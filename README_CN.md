@@ -130,7 +130,7 @@
 - 🔵 **[Anti-Claude](https://github.com/hongqi7/Anti-Claude)** — 通过零改包运行时 CDP 注入，将 Claude.app 风格的边做边说节奏、实时 `TodoWrite` 进度卡片与界面质感引入 Antigravity 桌面端。`Desktop UI`
 - 🟢 **[Antigravity Action Launchpad](https://github.com/404kidwiz/antigravity-action-launchpad)** — 零框架内联 MCP App（`ui://`）与规则插件，以单行快捷键命令条（`1`–`3`）、悬停 `Why`/`What` 决策检视器、`ChoicePicker` 选项芯片与两步确认护栏替代重复输入 `"go"`。`Cross-Platform · MCP App + Rules`
 - 🔵 **[AntiGravity Features (Toolkit)](https://github.com/WiseYaroslav28/antigravity-features-v2)** — 100% 本地 MIT 跨平台套件：4 层对话记忆（SQLite FTS5、关联图、离线 ONNX）、BYOK `gemini-decision-1` 零输出 Token MCP、12 语言界面（含简繁中文）、Context X-Ray、书签、`/guide` 与 Wrapped 导出。`Desktop UI + MCP + Skills`
-- 🔵 **[agy-open-with](https://github.com/Carsonn-Liu/agy_open_with)** — 零依赖插件，SessionStart 钩子拉起 CDP 桥接，为文件链接右键与右侧栏 `⋮` 菜单追加系统已注册的外部应用（真实图标、默认标记、系统选择器），兼容船板主题且拒绝启动可执行文件。`macOS · Hooks + Desktop UI`
+- 🔵 **[agy-open-with](https://github.com/Carsonn-Liu/agy_open_with)** — 零依赖无头 Sidecar CDP 桥接插件（随 Antigravity 同生同灭、无需外部 Node），为文件链接右键与右侧栏 `⋮` 菜单追加系统已注册外部应用（真实图标、默认标记、系统选择器），内置可选 CDP 启动助手且拒绝启动可执行文件。`macOS · Sidecar + Desktop UI`
 
 ---
 
