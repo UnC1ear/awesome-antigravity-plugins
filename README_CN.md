@@ -204,7 +204,7 @@
 - 🟢 **[agy-memory](https://github.com/maxLWS/agy-memory)** — 零依赖本地跨对话记忆插件（CLI / Desktop / IDE）：启动注入只读快照，支持对话流、产物与 Swarm 面板全文检索、文件/报错历史回溯、带修订校验的 Markdown 笔记及本机 Codex/Claude 会话联查。`MCP + Hooks + Rules + CLI`
 - 🟢 **[agy-guard](https://github.com/q18270781127-ai/agy-guard)** — 纯本地运行的 Antigravity 安全护栏与审计插件（2.0 / IDE / CLI）：通过 `PreToolUse` 拦截高危命令与越界写入，自动保存 SHA-256 写前快照与 `diff`/`restore` 回滚，并提供离线插件安全审计。`MCP + Hooks + Rules + CLI`
 - 🟢 **[Antigravity Conversation Renamer MCP](https://github.com/falconchen/antigravity-conversation-renamer-mcp)** — 基于 `node:sqlite` 的本地 MCP 服务（含 `/rename` Skill 与话题偏离自动更新 Rule），免重启在 `.pbtxt`、SQLite FTS5 与 Protobuf 缓存间原子同步重命名会话标题。`MCP + Skill + Rules`
-- 🟢 **[Session Title](https://github.com/Daytimeflow/agy-session-title)** — Google Antigravity 会话结构化自动命名插件，支持零配置与后台异步双模式、手改标题自动上锁，以及中英双语 MCP App 面板实现历史批量预览、5 步回退与一键撤销。`macOS · Linux · MCP App + Hooks + Skill + Rules`
+- 🟢 **[Session Title](https://github.com/Daytimeflow/agy-session-title)** — Google Antigravity 会话结构化自动命名插件，支持零配置与后台异步双模式、手改标题自动上锁，以及中英双语 MCP App 面板实现历史批量预览、5 步回退与一键撤销。`macOS · Linux · Windows · MCP App + Hooks + Skill + Rules`
 - 🟢 **[Anti-Power](https://github.com/mikessslxxx/anti-power)** — 本地会话浏览与清理工具，支持集中查看并按需清理 Antigravity 桌面端与 `agy` CLI 的历史对话数据。`CLI / Session Utility`
 - 🟢 **[Compaction Guard](https://github.com/Riho-He/antigravity-compaction-guard)** — 纯 Python 3.9+ 标准库零依赖上下文守护与 SHA-256 固定版本 `/handoff` 接力插件：在 260k/300k 首字延迟悬崖前预警，支持崩溃安全会话对账与只读本地日志自测报告卡。`macOS · Linux · Hooks + Skill + Rules`
 - 🟢 **[Token Saver](https://github.com/PrySky-Labs/context-copy-tokens)** — 零外部依赖（`MIT`）、100% 纯离线工作区重度 Token 文件审计、代码函数签名骨架提取（节省 75% 上下文）与精简 `git diff` 打包插件。`Plugin + MCP + Skill + IDE Extension`
