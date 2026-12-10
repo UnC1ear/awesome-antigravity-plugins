@@ -257,6 +257,7 @@
 - 🔵 **[Mint](https://github.com/mintdotgg/mint-antigravity-plugin)** — MIT 开源插件，通过 OAuth 连接 Mint 托管 MCP，可浏览项目、获取已完成的 GLB 文件，并根据文本或图片生成 3D 模型；生成会消耗 Mint Credits。`MCP`
 - 🟢 **[Podcast to Notion](https://github.com/JinghaoZhao/podcast-to-notion-skill)** — Apple Silicon 本地播客转写技能（Senko CoreML + MLX Qwen3-ASR，零 API Key），支持小宇宙与中英紫底双语 Notion MCP 同步。`macOS · Skill + Notion MCP`
 - 🔵 **[Mearl](https://github.com/mearlhq/mearl)** — 开源（`Apache-2.0`）本地 CLI、Skill 与可选 MCP 服务，让 Antigravity 复用已登录 Chrome 标签页与 Cookie，支持抓包、实时 Mock 与桌面/手机 Provider 扩展。`Cross-Platform · Skill + CLI + MCP`
+- 🔵 **[Screenhawk](https://github.com/trollwick/screenhawk)** — `MIT` 开源插件，通过 OAuth 连接 Screenhawk 托管 MCP 并附带 Skill，让智能体从设计好的页面模板与组件起步，获取 HTML/CSS 或 React + Tailwind 代码、设计令牌与动效；提供免费方案。`MCP + Skill`
 
 ---
 
