@@ -271,6 +271,7 @@
 - 🔵 **[Antigravity Telegram Bot](https://github.com/doublechest0/antigravity-telegram-bot)** — 基于原生 `agentapi` 的 Antigravity 一键式 Telegram 桥接机器人，无需 CDP 与 `agy` CLI 依赖。`Telegram Gateway`
 - 🔵 **[agy-remote-wecom](https://github.com/lukeinx/agy-remote-wecom)** — 在手机企业微信中通过出站 WebSocket 长连接（免公网服务器）远程遥控本机 `agy` 终端与后台 `agy acp` 会话，支持恢复历史会话、收发附件、切换模型/权限、卡片审批与产物回传。`macOS · Hooks + ACP`
 - 🔵 **[Gerdr](https://github.com/gerdr-dev/gerdr)** — `MIT` 开源桌面、浏览器和手机端界面，以 ACP 客户端驱动 `agy acp`，与 Claude Code、Codex、Gemini CLI 分屏并行；手机经加密中继或 Tailscale 连接，面板可接 Slack / 飞书消息。 `macOS · Windows · Web · Android`
+- 🔵 **[Verre](https://github.com/EveningStudy/verre)** — `MIT` 开源约 14 MB 原生 Rust 桌面与网页 ACP 客户端，直连 `agy acp` 与 Claude Code、Codex，支持只读检索本地历史、零提示词注入、原始 JSON 日志核验及局域网/Tailscale 手机审批。 `macOS · Windows · Linux · Web`
 - 🔵 **[Agent Remote](https://github.com/PrySky-Labs/agent-remote)** — 开源（MIT，零依赖）Antigravity 2.0 原生插件、MCP 服务与生命周期 Hook 桥接器：15 秒相机扫码直连（免聊天软件与注册），支持 `Win+L` 锁屏声音提醒、免提语音回复与零知识 `AES-256-GCM` 端到端加密。`macOS · Windows · Linux · Plugin + MCP + Hooks`
 - 🔵 **[Antigravity Remote](https://github.com/loginov-kirill/antigravity-remote)** — 开源（MIT）原生 SwiftUI iOS、Apple Watch 与 macOS 灵动岛 HUD 移动伴侣：支持 SSE 实时智能体流、一键工具审批、桌面小组件、本地端口预览代理与扫码加密隧道直连。`macOS · iOS · watchOS · HUD + Gateway`
 
