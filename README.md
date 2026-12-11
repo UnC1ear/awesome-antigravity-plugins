@@ -238,6 +238,7 @@
 - 🔵 **[LogBrew](https://github.com/LogBrewCo/observability)** — MIT-licensed plugin (`plugins/logbrew`) that connects the hosted LogBrew MCP server with OAuth and adds 4 skills to debug a production error, add error tracking to an app, read product analytics, and check a release after a deploy. Installs with `agy plugin install`. `MCP + Skills`
 - 🔵 **[IPRwise](https://github.com/asimokat/iprwise-eklenti)** — MIT-licensed global IP & WIPO plugin connecting the hosted read-only IPRwise OAuth MCP server (25 tools: IP rules in 191 jurisdictions, holiday-aware deadlines, official & Madrid CHF fees, Nice 2027 audits, WIPO registers & 25k+ attorneys) with 5 skills and 2 subagents. `MCP + Skills + Subagents`
 - 🔵 **[AxiVault MCP Toolkit](https://github.com/95xp4qk8y5-code/axivault-mcp-toolkit)** — Zero-dependency MIT plugin pairing a local stdio MCP server and remote Streamable HTTP gateway for Cancun EVM bytecode audits, GHSA/OSV + EPSS supply-chain checks, DeFi yield previews (`$0` samples; full queries via x402 Base USDC), and token burn estimates. `Plugin + MCP + Skill`
+- 🔵 **[Termalin](https://github.com/termalinapp/termalin-plugin)** — MIT-licensed plugin that connects the hosted Termalin OAuth MCP server (commercial service) with 10 skills to run commands, edit files over SFTP, query databases and read metrics and alerts on your own servers, reached through an outbound Connector with no SSH key in the agent. `MCP + Skills`
 
 ---
 
