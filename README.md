@@ -273,6 +273,7 @@
 - 🔵 **[Gerdr](https://github.com/gerdr-dev/gerdr)** — Open-source `MIT` desktop, browser and phone GUI that drives `agy acp` as an ACP client next to Claude Code, Codex and Gemini CLI in splits and tabs, with a phone app over an encrypted relay or Tailscale and Slack/Feishu panels. `macOS · Windows · Web · Android`
 - 🔵 **[Agent Remote](https://github.com/PrySky-Labs/agent-remote)** — Open-source (MIT) Antigravity 2.0 plugin, MCP server, and hook bridge for 15s camera QR pairing (no messenger or signup), lock-screen sound alerts behind `Win+L`, voice replies, and zero-knowledge `AES-256-GCM` E2EE. `macOS · Windows · Linux · Plugin + MCP + Hooks`
 - 🔵 **[Antigravity Remote](https://github.com/loginov-kirill/antigravity-remote)** — Open-source (MIT) native SwiftUI iOS, Apple Watch & macOS Dynamic Island HUD companion for Antigravity Desktop/IDE: real-time SSE agent streaming, 1-tap tool approvals, Home Screen widgets, Live Previews proxy, and QR tunnel pairing. `macOS · iOS · watchOS · HUD + Gateway`
+- 🟡 **[hachimia](https://github.com/Buddy-Further/hachimia)** — Open-source (Apache-2.0) pure-native Android workbench running unmodified official `agy` CLI and OpenAI-compatible backends with ~250 no-root Termux packages, isolated `.invalid` viewers, optional Shizuku `priv`, and Lean 4 core. `Android · Native GUI + OpenAI Bridge`
 
 ### Outbound Worker Delegation & Harness Migration
 
