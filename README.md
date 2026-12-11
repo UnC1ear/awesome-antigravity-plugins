@@ -118,6 +118,7 @@
 - 🟢 **[HTML Preview (`antigravity-html-preview`)](https://github.com/lzygogo/antigravity-html-preview)** — Zero-dependency local HTML live previewer in the Auxiliary Pane with sandboxed iframe rendering, native vector zoom, auto-reload on save, selection quoting, element picking for SVG/tables, and AI Q&A. `Aux Pane Sidecar + Skill + Rules`
 - 🟢 **[Android ADB (`android-adb-mcp`)](https://github.com/hokanosekai/android-adb-mcp)** — Hardened Android ADB MCP server (35 tools) and Auxiliary Pane MCP App with 30fps live `scrcpy` H.264/WebCodecs mirroring, direct keyboard typing, Figma-style UI element comments, live logcat, and a `PreToolUse` safety hook. `Cross-Platform · MCP App + MCP + Hooks`
 - 🟢 **[Video Annotator (`video-annotator`)](https://github.com/oldsixxiaolv/video-annotator)** — Zero-dependency frame-accurate video review workbench in the Auxiliary Pane: draw boxes/arrows on exact frames, send 1:1 ROI crops, 4-frame strips & pixel diffs via MCP, and A/B split-compare v1/v2 renders. `Cross-Platform · Aux Pane Sidecar + MCP + Hooks + Skill`
+- 🟢 **[AGY Market (`agy-market`)](https://github.com/Yawanaika/agy-market)** — MIT-licensed visual community plugin marketplace and manager combining a local MCP server, interactive SEP-1865 MCP App console, static capability scan, WebDAV/Gist backup sync, and bilingual Web Storefront. `Cross-Platform · MCP App + MCP + Skill + Rules`
 
 ### Interface Suites & Step Experience
 
@@ -239,6 +240,7 @@
 - 🔵 **[IPRwise](https://github.com/asimokat/iprwise-eklenti)** — MIT-licensed global IP & WIPO plugin connecting the hosted read-only IPRwise OAuth MCP server (25 tools: IP rules in 191 jurisdictions, holiday-aware deadlines, official & Madrid CHF fees, Nice 2027 audits, WIPO registers & 25k+ attorneys) with 5 skills and 2 subagents. `MCP + Skills + Subagents`
 - 🔵 **[AxiVault MCP Toolkit](https://github.com/95xp4qk8y5-code/axivault-mcp-toolkit)** — Zero-dependency MIT plugin pairing a local stdio MCP server and remote Streamable HTTP gateway for Cancun EVM bytecode audits, GHSA/OSV + EPSS supply-chain checks, DeFi yield previews (`$0` samples; full queries via x402 Base USDC), and token burn estimates. `Plugin + MCP + Skill`
 - 🔵 **[Termalin](https://github.com/termalinapp/termalin-plugin)** — MIT-licensed plugin that connects the hosted Termalin OAuth MCP server (commercial service) with 10 skills to run commands, edit files over SFTP, query databases and read metrics and alerts on your own servers, reached through an outbound Connector with no SSH key in the agent. `MCP + Skills`
+- 🔵 **[SkyAccess](https://github.com/sky-access/skyaccess-mcp)** — MIT-licensed plugin (`integrations/antigravity/skyaccess`) connecting Antigravity to the hosted SkyAccess MCP server (free, no API key) to search 5,000+ live private-jet empty-leg flights, get charter price estimates, and submit booking requests (no payment). `Remote MCP`
 
 ---
 

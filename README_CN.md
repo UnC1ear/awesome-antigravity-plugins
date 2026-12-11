@@ -118,6 +118,7 @@
 - 🟢 **[HTML Preview (`antigravity-html-preview`)](https://github.com/lzygogo/antigravity-html-preview)** — 零依赖本地 HTML 实时预览侧边栏插件，支持沙箱安全渲染、原生矢量缩放、保存自动刷新、划词引用、SVG 图表/表格元素框选与当前对话 AI 提问联动。`Aux Pane Sidecar + Skill + Rules`
 - 🟢 **[Android ADB (`android-adb-mcp`)](https://github.com/hokanosekai/android-adb-mcp)** — 加固版 Android ADB MCP 服务（35 项工具）与辅助面板 MCP App，支持 30fps `scrcpy` H.264/WebCodecs 实时投屏、键盘直输、UI 元素批注截图、实时 logcat 与 `PreToolUse` 安全钩子。`Cross-Platform · MCP App + MCP + Hooks`
 - 🟢 **[Video Annotator (`video-annotator`)](https://github.com/oldsixxiaolv/video-annotator)** — 零依赖右侧辅助栏逐帧视频审片工作台：支持逐帧画框/箭头批注、通过 MCP 发送 1:1 局部裁剪、4 帧动态条与像素 Diff 证据包，并本地分屏 A/B 对比 v1/v2 渲染成片。`Cross-Platform · Aux Pane Sidecar + MCP + Hooks + Skill`
+- 🟢 **[AGY Market (`agy-market`)](https://github.com/Yawanaika/agy-market)** — MIT 开源可视化社区插件市场与管理器：集成原生本地 MCP 服务、交互式 SEP-1865 MCP App 控制台、插件静态能力扫描、WebDAV/Gist 备份同步与中英双语 Web 展示站。`Cross-Platform · MCP App + MCP + Skill + Rules`
 
 ### 桌面界面套件与步骤交互增强
 
@@ -239,6 +240,7 @@
 - 🔵 **[IPRwise](https://github.com/asimokat/iprwise-eklenti)** — MIT 开源全球知识产权与 WIPO 情报插件：通过 OAuth 接入只读托管版 IPRwise MCP（25 个工具，覆盖 191 国知产规则、法定绝限与官费核算、Nice 2027 审查、马德里/海牙/PCT 检索及 2.5 万+ 代理律师），含 5 项技能与 2 个子代理。`MCP + Skills + Subagents`
 - 🔵 **[AxiVault MCP Toolkit](https://github.com/95xp4qk8y5-code/axivault-mcp-toolkit)** — 零依赖 MIT 插件，包含本地 stdio 与远程 Streamable HTTP MCP 及技能包，支持 EVM 字节码审计、GHSA+EPSS 供应链漏洞筛查、DeFi 免费样本预览（完整查询按次走 x402 Base USDC）与 Token 成本测算。`Plugin + MCP + Skill`
 - 🔵 **[Termalin](https://github.com/termalinapp/termalin-plugin)** — MIT 许可的插件，通过 OAuth 接入托管的 Termalin MCP 服务（商业服务），附带 10 个技能：在自己的服务器上执行命令、通过 SFTP 编辑文件、查询数据库、查看指标与告警；经由出站 Connector 连接，智能体无需 SSH 密钥。`MCP + Skills`
+- 🔵 **[SkyAccess](https://github.com/sky-access/skyaccess-mcp)** — MIT 许可插件（位于 `integrations/antigravity/skyaccess`），连接托管版 SkyAccess 远程 MCP 服务（免费且免 API Key），支持搜索 5,000+ 实时私人飞机空腿航班、获取包机报价估算并提交预订请求（不涉及在线支付）。`Remote MCP`
 
 ---
 
