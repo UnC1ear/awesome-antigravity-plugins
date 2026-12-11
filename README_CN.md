@@ -210,6 +210,7 @@
 - 🟢 **[Token Saver](https://github.com/PrySky-Labs/context-copy-tokens)** — 零外部依赖（`MIT`）、100% 纯离线工作区重度 Token 文件审计、代码函数签名骨架提取（节省 75% 上下文）与精简 `git diff` 打包插件。`Plugin + MCP + Skill + IDE Extension`
 - 🟢 **[Env Shield](https://github.com/PrySky-Labs/cloak-env-secrets)** — 零外部依赖（`MIT`）、100% 纯离线密钥泄露扫描器（脱敏输出，绝不把明文密钥带入上下文）、`.env.example` 脱敏模板生成与 `.gitignore`/`.claudeignore`/`.cursorignore`/`.aiexclude` 一键锁定。`Plugin + MCP + Skill + IDE Extension`
 - 🟢 **[Agent Primitives (`ap`)](https://github.com/xgbtxy/ap)** — 零依赖 MIT Rust CLI/MCP（`v2.105.0`，`io.github.xgbtxy/ap`）：10 语言 AST、跨合约 CEI 审计、FTS5 压缩、50 槽 WAL Undo 与 IPI 扫描。`Rust · Hooks + MCP + Skills + Rules + CLI`
+- 🟢 **[Horon](https://github.com/Dataojitori/horon)** — 本地图谱记忆与钩子运行时（CLI / Desktop / IDE，也支持其他编码 Agent）：Agent 用 Python CLI 记下经验并挂到钩子事件上，事件发生时自动提醒，或在工具执行前拦截。`Python · Hooks + MCP + Skills + CLI`
 
 ### 规范驱动工程流、Swarm 编排与深度研究
 
